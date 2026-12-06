@@ -1,16 +1,26 @@
-## Hi there 👋
+![lunarine — Student and independent creator](./banner.svg)
 
-<!--
-**lunarine-labs/lunarine-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I'm a student and independent creator exploring AI-native software development, competitive FPS design, and human–AI collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build practical systems, experiment with frontier models, and document what I learn along the way.
+
+## Selected projects
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **MonitorSuite** | Multi-platform live monitoring, recording, and automation. | In development |
+| **Paper & Ink Frontline** | An experimental competitive FPS built with Godot. | Prototype |
+| **Shenren Skill** | Experimental workflows for autonomous AI development and engineering review. | Preparing release |
+
+## Currently exploring
+
+- Autonomous software engineering
+- Frontier model capabilities and evaluation
+- Competitive FPS systems and level design
+- Human–AI interaction
+
+---
+
+<p align="center"><sub>66CCFF</sub></p>

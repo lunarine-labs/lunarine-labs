@@ -10,9 +10,9 @@ I build practical systems, experiment with frontier models, and document what I 
 
 | Project | Description | Status |
 | :--- | :--- | :--- |
-| **MonitorSuite** | Multi-platform live monitoring, recording, and automation. | In development |
+| **[MonitorSuite](https://github.com/lunarine-labs/MonitorSuite)** | Multi-platform live monitoring, recording, and automation. | In development |
 | **Paper & Ink Frontline** | An experimental competitive FPS built with Godot. | Prototype |
-| **Shenren Skill** | Experimental workflows for autonomous AI development and engineering review. | Preparing release |
+| **[Shenren Skill](https://github.com/lunarine-labs/codex-workflow)** | Experimental workflows for autonomous AI development and engineering review. | Public · CC BY 4.0 |
 
 ## Currently exploring
 

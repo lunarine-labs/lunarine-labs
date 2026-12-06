@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232.5" viewBox="0 0 640 155" role="img" aria-label="lunarine. Student and independent creator">
+  <rect width="640" height="155" rx="8" fill="#E5F6FF"/>
+  <circle cx="619" cy="-32" r="145" fill="#66CCFF" opacity=".16"/>
+  <circle cx="662" cy="119" r="110" fill="#66CCFF" opacity=".15"/>
+  <rect x="28" y="29" width="26" height="4" rx="2" fill="#66CCFF"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="28" y="77" font-size="39" font-weight="600" letter-spacing="1" fill="#183B50">lunarine.</text>
+    <text x="30" y="106" font-size="13" letter-spacing="1.3" fill="#426C85">STUDENT · INDEPENDENT CREATOR</text>
+    <text x="30" y="131" font-size="12" fill="#426C85">AI-native development / Competitive FPS / Human–AI interaction</text>
+  </g>
+  <path d="M570 27v18 M561 36h18" stroke="#66CCFF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="600" cy="64" r="4" fill="#66CCFF"/>
+</svg>

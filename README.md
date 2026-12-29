@@ -10,7 +10,7 @@ I build practical systems, experiment with frontier models, and document what I 
 
 | Project | Description | Status |
 | :--- | :--- | :--- |
-| **[CS2 Timing Calculator](https://github.com/lunarine-labs/cs2-timing-calculator)** | Compare routes, sightlines, and shot timing from a map position or a demo tick. | [Windows · v1.0.1](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.1) |
+| **[CS2 Timing Calculator](https://github.com/lunarine-labs/cs2-timing-calculator)** | Compare routes, first sightlines and shot timing on seven maps, starting from map positions or a local demo tick. | [Windows · Latest](https://github.com/lunarine-labs/cs2-timing-calculator/releases/latest) |
 | **[MonitorSuite](https://github.com/lunarine-labs/MonitorSuite)** | Multi-platform live monitoring, recording, and automation. | [Windows · Beta 6](https://github.com/lunarine-labs/MonitorSuite/releases/tag/v1.0.0-beta.6) |
 | **Paper & Ink Frontline** | An experimental competitive FPS built with Godot. | Prototype |
 | **[Shenren Skill](https://github.com/lunarine-labs/codex-workflow)** | Experimental workflows for autonomous AI development and engineering review. | Public · CC BY 4.0 |
